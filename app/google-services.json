@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1055489318855",
+    "firebase_url": "https://quicknovel-default-rtdb.firebaseio.com",
+    "project_id": "quicknovel",
+    "storage_bucket": "quicknovel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055489318855:android:5f7507e1b38e7512e9c3e2",
+        "android_client_info": {
+          "package_name": "com.lagradost.quicknovel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2cBfZWXvpqlPnlKGIwZp6dC1ivWrM7Sw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055489318855:android:a9c3195c15f957e4e9c3e2",
+        "android_client_info": {
+          "package_name": "com.lagradost.quicknovel.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2cBfZWXvpqlPnlKGIwZp6dC1ivWrM7Sw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- ============================= -->
+    <!--      🔍 SEARCH SETTINGS       -->
+    <!-- ============================= -->
+    <PreferenceCategory
+            android:key="search"
+            android:title="Search"
+            app:isPreferenceVisible="true">
+
+        <SwitchPreference
+                android:layout="@layout/pref_switch_modern"
+                android:icon="@drawable/search_icon_white"
+                android:key="advanced_search"
+                android:title="Advanced Search"
+                android:summary="Gives you the search results separated by provider"
+                app:defaultValue="true" />
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:icon="@drawable/ic_baseline_cloud_24"
+                android:key="search_providers_list_key"
+                android:title="Search Providers"
+                app:useSimpleSummaryProvider="true" />
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:icon="@drawable/netflix_download"
+                android:key="download_path_key"
+                android:title="@string/download_path_pref" />
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:icon="@drawable/ic_baseline_language_24"
+                android:key="provider_lang_key"
+                android:title="@string/provider_lang_settings" />
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:icon="@drawable/ic_baseline_language_24"
+                android:key="locale_key"
+                android:title="@string/locale_settings" />
+
+    </PreferenceCategory>
+
+
+    <!-- ============================= -->
+    <!--        ⚙ GENERAL SETTINGS     -->
+    <!-- ============================= -->
+    <PreferenceCategory
+            android:key="general"
+            android:title="General"
+            app:isPreferenceVisible="true">
+
+        <ListPreference
+                android:layout="@layout/pref_item_modern"
+                android:icon="@drawable/ic_baseline_star_24"
+                android:key="rating_format_key"
+                android:title="Rating Format"
+                android:summary="Choose how ratings are displayed"
+                android:defaultValue="star"
+                android:entries="@array/rating_format_entries"
+                android:entryValues="@array/rating_format_values" />
+
+        <ListPreference
+                android:layout="@layout/pref_item_modern"
+                android:icon="@drawable/ic_baseline_grid_view_24"
+                android:key="download_format_key"
+                android:title="Library Display Mode"
+                android:summary="Choose how the library is displayed"
+                android:defaultValue="list"
+                android:entries="@array/DownloadGridFormat"
+                android:entryValues="@array/DownloadGridFormatData" />
+
+        <SwitchPreference
+                android:layout="@layout/pref_switch_modern"
+                android:key="auto_update_key"
+                android:title="Show app updates"
+                android:summary="Automatically search for new updates on start"
+                app:defaultValue="true"
+                android:icon="@drawable/ic_baseline_notifications_active_24" />
+
+        <SwitchPreference
+                android:layout="@layout/pref_switch_modern"
+                android:key="external_reader_key"
+                android:title="External reader"
+                android:summary="Use an external app to read"
+                app:defaultValue="true"
+                android:icon="@drawable/ic_baseline_menu_book_24" />
+
+        <SwitchPreference
+                android:layout="@layout/pref_switch_modern"
+                android:key="remove_external_key"
+                android:title="Remove Bloat"
+                android:summary="Removes title and translator from all pages, will cause longer generation time"
+                app:defaultValue="true"
+                android:icon="@drawable/ic_baseline_edit_24" />
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:key="theme_key"
+                android:title="@string/theme"
+                android:icon="@drawable/ic_baseline_color_lens_24"
+                app:useSimpleSummaryProvider="true" />
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:key="primary_color_key"
+                android:title="@string/primary_color_settings"
+                android:icon="@drawable/ic_baseline_color_lens_24"
+                app:useSimpleSummaryProvider="true" />
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:title="Check for Update"
+                android:key="manual_check_update_key"
+                android:icon="@drawable/ic_baseline_system_update_24" />
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:key="backup_key"
+                android:title="@string/backup_settings"
+                android:icon="@drawable/baseline_save_as_24" />
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:key="restore_key"
+                android:title="@string/restore_settings"
+                android:icon="@drawable/baseline_restore_page_24" />
+    </PreferenceCategory>
+
+
+    <!-- ============================= -->
+    <!--          ℹ EXTRA INFO         -->
+    <!-- ============================= -->
+    <PreferenceCategory
+            android:key="extra"
+            android:title="Info"
+            app:isPreferenceVisible="true">
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:title="Github"
+                android:icon="@drawable/ic_github_logo"
+                app:summary="https://github.com/LagradOst/QuickNovel">
+            <intent
+                    android:action="android.intent.action.VIEW"
+                    android:data="https://github.com/LagradOst/QuickNovel" />
+        </Preference>
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:title="Anime and Movie app by the same devs"
+                android:icon="@drawable/ic_github_logo"
+                app:summary="https://github.com/recloudstream/cloudstream">
+            <intent
+                    android:action="android.intent.action.VIEW"
+                    android:data="https://github.com/recloudstream/cloudstream" />
+        </Preference>
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:title="Join Discord"
+                android:icon="@drawable/ic_baseline_discord_24"
+                app:summary="https://discord.gg/5Hus6fM">
+            <intent
+                    android:action="android.intent.action.VIEW"
+                    android:data="https://discord.gg/5Hus6fM" />
+        </Preference>
+
+        <Preference
+                android:layout="@layout/pref_item_modern"
+                android:key="logout_key"
+                android:title="Logout"
+                android:summary="Keluar dari akun dan kembali ke halaman login"
+                android:icon="@drawable/ic_logout" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

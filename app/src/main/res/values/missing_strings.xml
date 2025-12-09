@@ -1,0 +1,21 @@
+<resources>
+    <string name="alpha_sort_az">A → Z</string>
+    <string name="alpha_sort_za">Z → A</string>
+    <string name="download_perc_hl">Highest → Lowest</string>
+    <string name="download_perc_lh">Lowest → Highest</string>
+    <string name="download_sort_hl">Newest → Oldest</string>
+    <string name="download_sort_lh">Oldest → Newest</string>
+    <string name="error_loading_chapter">Error loading chapter</string>
+    <string name="exampleTXT">Example</string>
+    <string name="general_settings">General Settings</string>
+    <string name="generate_epub">Generate EPUB</string>
+    <string name="history_more_options">More Options</string>
+    <string name="home_title_text">Home</string>
+    <string name="open_text">Open</string>
+    <string name="overall_rating_format">Overall Rating Format</string>
+    <string name="provider_list_key">Provider List</string>
+    <string name="read_action_chapters_formatted">Read Chapters</string>
+    <string name="read_text_size">Text Size</string>
+    <string name="rotation_type">Rotation Type</string>
+    <string name="update_text">Update</string>
+</resources>

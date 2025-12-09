@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+        android:interpolator="@android:anim/bounce_interpolator"
+        android:fillAfter="false">
+
+    <!-- Fade in -->
+    <alpha
+            android:duration="120"
+            android:fromAlpha="0.65"
+            android:toAlpha="1.0"/>
+
+    <!-- Scale up -->
+    <scale
+            android:duration="150"
+            android:fromXScale="1.0"
+            android:fromYScale="1.0"
+            android:toXScale="1.20"
+            android:toYScale="1.20"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+
+    <!-- Scale down (bounce effect) -->
+    <scale
+            android:startOffset="150"
+            android:duration="180"
+            android:fromXScale="1.20"
+            android:fromYScale="1.20"
+            android:toXScale="1.0"
+            android:toYScale="1.0"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+</set>

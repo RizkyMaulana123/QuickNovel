@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_soft_gradient">
+
+    <!-- ROOT UTAMA -->
+    <FrameLayout
+            android:id="@+id/homeRoot"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+            <!-- ============================== -->
+            <!-- NAV HOST FLOATING MODERN       -->
+            <!-- ============================== -->
+            <fragment
+                    android:id="@+id/nav_host_fragment"
+                    android:name="androidx.navigation.fragment.NavHostFragment"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+
+                    android:background="@drawable/bg_floating_card"
+                    android:elevation="14dp"
+
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toTopOf="@id/nav_view"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+
+                    app:defaultNavHost="true"
+                    app:navGraph="@navigation/mobile_navigation" />
+
+            <!-- ============================== -->
+            <!-- BOTTOM NAV (PUTIH + ANIMASI)   -->
+            <!-- ============================== -->
+            <com.google.android.material.bottomnavigation.BottomNavigationView
+                    android:id="@+id/nav_view"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_margin="14dp"
+
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+
+                    android:background="@drawable/bg_bottom_white"
+                    android:foreground="?attr/selectableItemBackgroundBorderless"
+                    android:elevation="24dp"
+
+                    app:itemIconTint="@color/item_select_color"
+                    app:itemTextColor="@color/item_select_color"
+                    app:labelVisibilityMode="unlabeled"
+                    app:menu="@menu/bottom_nav_menu" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </FrameLayout>
+</FrameLayout>
